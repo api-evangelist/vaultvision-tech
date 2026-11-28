@@ -1,4 +1,4 @@
-# vaultvision-tech
+# VaultVision
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,128 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vaultvision-tech is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vaultvision.tech/
+VaultVision provides independent analytics and risk intelligence for Hyperliquid vaults. It offers live public evidence, research dashboards, rankings, and risk assessments without custody or execution. Users can explore vault performance, drawdown, TVL, and whale flow through a transparent, data‑driven interface, receiving email updates and free research newsletters.
+
+**Areas:** Finance · Analytics · Crypto · DeFi · Risk
+
+## VaultVision on APIs.io
+
+Everything profiled for VaultVision is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vaultvision-tech/](https://apis.io/providers/vaultvision-tech/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [VaultVision Health API](https://apis.io/apis/vaultvision-tech/vaultvision-tech-health-api/) — Service freshness and protocol coverage
+- [VaultVision Rankings API](https://apis.io/apis/vaultvision-tech/vaultvision-tech-rankings-api/) — Current model rankings; not recommendations or promises of future performance
+- [VaultVision Signals API](https://apis.io/apis/vaultvision-tech/vaultvision-tech-signals-api/) — Rule-based changes for research context; not trade instructions
+- [VaultVision Vaults API](https://apis.io/apis/vaultvision-tech/vaultvision-tech-vaults-api/) — Observed vault records with VaultVision research fields
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VaultVision Agentic Access](https://apis.io/agentic-access/vaultvision-tech/vaultvision-tech-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [HealthResponse](https://apis.io/schemas/vaultvision-tech/vaultvision-tech-health-response/)
+- [RankingResponse](https://apis.io/schemas/vaultvision-tech/vaultvision-tech-ranking-response/)
+- [Signal](https://apis.io/schemas/vaultvision-tech/vaultvision-tech-signal/)
+- [VaultCard](https://apis.io/schemas/vaultvision-tech/vaultvision-tech-vault-card/)
+- [VaultDetail](https://apis.io/schemas/vaultvision-tech/vaultvision-tech-vault-detail/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vaultvision Tech Context](https://apis.io/jsonld/vaultvision-tech/vaultvision-tech-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VaultVision API Rules](https://apis.io/rules/vaultvision-tech/vaultvision-tech-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VaultVision Domain Security](https://apis.io/security/vaultvision-tech/vaultvision-tech-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vaultvision.tech/)
+- [Documentation](https://vaultvision.tech/developers)
+- [Getting started](https://vaultvision.tech/developers#agents)
+- [API reference](https://vaultvision.tech/openapi.json)
+- [Support](https://vaultvision.tech/support)
+- [Blog](https://vaultvision.tech/blog)
+- [Terms of service](https://vaultvision.tech/terms)
+- [Privacy policy](https://vaultvision.tech/privacy)
+
+## API Evangelist rating
+
+**Kin Score 42.0** — developing · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 60.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 17.0 |
+
+**Agent readiness 31.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vaultvision-tech/](https://apis.io/providers/vaultvision-tech/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VaultVision: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vaultvision-tech/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
